@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PM Jobs – Bangalore | Shobhit</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', Arial, sans-serif; background: #f4f6fb; color: #222; }
+
+    header { background: linear-gradient(135deg, #1a73e8, #0d47a1); color: white; padding: 28px 40px 20px; }
+    header h1 { font-size: 1.8rem; font-weight: 700; }
+    header p  { font-size: 0.95rem; opacity: 0.85; margin-top: 4px; }
+
+    .meta-bar {
+      display: flex; align-items: center; gap: 16px;
+      background: white; padding: 12px 40px;
+      border-bottom: 1px solid #e0e0e0; flex-wrap: wrap;
+    }
+    .meta-bar span { font-size: 0.85rem; color: #555; }
+    .badge       { background: #e8f0fe; color: #1a73e8; border-radius: 20px; padding: 3px 12px; font-size: 0.8rem; font-weight: 600; }
+    .badge-green { background: #e8f5e9; color: #2e7d32; border-radius: 20px; padding: 3px 12px; font-size: 0.8rem; font-weight: 600; }
+
+    .refresh-btn {
+      margin-left: auto; padding: 5px 14px; border-radius: 20px;
+      border: 1.5px solid #1a73e8; color: #1a73e8; background: white;
+      font-size: 0.8rem; font-weight: 600; cursor: pointer;
+      transition: all 0.15s;
+    }
+    .refresh-btn:hover { background: #1a73e8; color: white; }
+    .refresh-btn.spinning { opacity: 0.6; pointer-events: none; }
+
+    .live-dot {
+      display: inline-block; width: 8px; height: 8px;
+      background: #43a047; border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.3} }
+
+    .controls {
+      display: flex; gap: 12px; padding: 16px 40px;
+      flex-wrap: wrap; align-items: center;
+    }
+    .controls input {
+      flex: 1; min-width: 200px; max-width: 320px;
+      padding: 8px 14px; border: 1px solid #ccc;
+      border-radius: 8px; font-size: 0.88rem;
+    }
+    .fit-tabs { display: flex; gap: 6px; }
+    .fit-tab {
+      padding: 6px 14px; border-radius: 20px; font-size: 0.8rem; font-weight: 600;
+      border: 1.5px solid #ddd; background: white; cursor: pointer; transition: all 0.15s;
+    }
+    .fit-tab.active, .fit-tab:hover { background: #1a73e8; color: white; border-color: #1a73e8; }
+    .count-label { font-size: 0.82rem; color: #777; margin-left: auto; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+      gap: 22px; padding: 20px 40px 40px;
+    }
+
+    .card {
+      background: white; border-radius: 14px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+      overflow: hidden; display: flex; flex-direction: column;
+      transition: box-shadow 0.2s;
+    }
+    .card:hover { box-shadow: 0 8px 24px rgba(0,0,0,0.12); }
+
+    .fit-ribbon { display: flex; align-items: center; gap: 8px; padding: 8px 18px; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
+    .fit-good    { background: #e3f2fd; color: #0d47a1; }
+    .fit-partial { background: #fff8e1; color: #e65100; }
+    .fit-weak    { background: #fce4ec; color: #880e4f; }
+    .fit-strong  { background: #e8f5e9; color: #1b5e20; }
+
+    .card-main { padding: 16px 20px 12px; }
+    .card-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .card-title  { font-size: 1rem; font-weight: 700; color: #1a1a1a; line-height: 1.3; }
+    .card-company{ font-size: 0.87rem; color: #1a73e8; font-weight: 600; margin-top: 2px; }
+    .pill-new    { background: #fff3e0; color: #e65100; border-radius: 20px; padding: 3px 10px; font-size: 0.72rem; font-weight: 700; white-space: nowrap; }
+    .card-meta   { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; font-size: 0.8rem; color: #666; }
+    .exp-tag     { background: #f3e8ff; color: #6a1b9a; border-radius: 6px; padding: 2px 9px; font-size: 0.78rem; font-weight: 700; }
+    .card-comp   { font-size: 0.83rem; color: #333; font-weight: 600; margin-top: 8px; }
+
+    .apply-btn {
+      display: block; margin: 10px 20px 0;
+      background: #1a73e8; color: white; padding: 8px 16px;
+      border-radius: 8px; font-size: 0.84rem; font-weight: 600;
+      text-decoration: none; text-align: center; transition: background 0.2s;
+    }
+    .apply-btn:hover { background: #1558b0; }
+
+    .tabs { display: flex; border-top: 1px solid #f0f0f0; margin-top: 14px; }
+    .tab-btn {
+      flex: 1; padding: 9px 4px; font-size: 0.75rem; font-weight: 600;
+      border: none; background: none; cursor: pointer; color: #888;
+      border-bottom: 2px solid transparent; transition: all 0.15s;
+    }
+    .tab-btn.active, .tab-btn:hover { color: #1a73e8; border-bottom-color: #1a73e8; }
+
+    .tab-content { display: none; padding: 14px 20px 18px; background: #fafcff; }
+    .tab-content.active { display: block; }
+
+    .sw-title { font-size: 0.75rem; font-weight: 700; color: #888; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 8px; }
+    .sw-list  { list-style: none; display: flex; flex-direction: column; gap: 5px; }
+    .sw-list li { font-size: 0.83rem; padding-left: 22px; position: relative; line-height: 1.4; color: #333; }
+    .sw-list.strengths li::before { content: "✅"; position: absolute; left: 0; font-size: 0.7rem; top: 2px; }
+    .sw-list.gaps li::before      { content: "⚠️"; position: absolute; left: 0; font-size: 0.7rem; top: 2px; }
+
+    .referral-block { margin-bottom: 14px; }
+    .ref-section-title { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #888; margin-bottom: 8px; }
+    .ref-person { display: flex; align-items: center; gap: 10px; padding: 7px 0; border-bottom: 1px solid #f0f0f0; }
+    .ref-person:last-child { border-bottom: none; }
+    .ref-avatar { width: 32px; height: 32px; border-radius: 50%; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 0.72rem; font-weight: 700; color: white; }
+    .connected-avatar { background: linear-gradient(135deg, #2e7d32, #43a047); }
+    .cold-avatar      { background: linear-gradient(135deg, #1a73e8, #0d47a1); }
+    .ref-info  { flex: 1; min-width: 0; }
+    .ref-name  { font-size: 0.83rem; font-weight: 600; color: #1a1a1a; }
+    .ref-role  { font-size: 0.74rem; color: #777; }
+    .ref-hook  { font-size: 0.72rem; color: #555; font-style: italic; margin-top: 2px; }
+    .ref-link  { font-size: 0.74rem; color: #1a73e8; font-weight: 600; text-decoration: none; padding: 3px 8px; border: 1px solid #1a73e8; border-radius: 6px; white-space: nowrap; transition: all 0.15s; }
+    .ref-link:hover { background: #1a73e8; color: white; }
+
+    .outreach-title { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #888; margin-bottom: 6px; margin-top: 10px; }
+    .outreach-steps { font-size: 0.81rem; color: #444; list-style: decimal; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; }
+
+    .msg-hook { margin-top: 10px; padding: 10px 12px; background: #f0f4ff; border-left: 3px solid #1a73e8; border-radius: 0 8px 8px 0; font-size: 0.81rem; color: #333; line-height: 1.5; font-style: italic; }
+    .msg-hook-label { font-size: 0.72rem; font-weight: 700; color: #1a73e8; font-style: normal; margin-bottom: 4px; }
+
+    .empty { text-align: center; padding: 60px; color: #999; grid-column: 1/-1; }
+    .loading { text-align: center; padding: 60px; color: #999; grid-column: 1/-1; font-size: 1.1rem; }
+    footer { text-align: center; padding: 20px; font-size: 0.76rem; color: #aaa; border-top: 1px solid #eee; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>📍 PM Jobs — Bangalore · Referral Dashboard</h1>
+  <p>Powered by LinkedIn · ≤5 yrs experience · Auto-updates every 30 min</p>
+</header>
+
+<div class="meta-bar">
+  <span><span class="live-dot"></span> Live</span>
+  <span>Last updated: <strong id="last-updated">—</strong></span>
+  <span class="badge" id="total-badge">— listings</span>
+  <span class="badge-green">✅ ≤5 yrs exp</span>
+  <span>📧 sbamoria99@gmail.com</span>
+  <button class="refresh-btn" id="refresh-btn" onclick="loadJobs()">⟳ Refresh</button>
+</div>
+
+<div class="controls">
+  <input type="text" id="search-box" placeholder="🔍 Search by title or company…" oninput="applyFilters()"/>
+  <div class="fit-tabs">
+    <button class="fit-tab active" onclick="filterFit('all',this)">All</button>
+    <button class="fit-tab" onclick="filterFit('good',this)">Good Fit</button>
+    <button class="fit-tab" onclick="filterFit('partial',this)">Partial</button>
+    <button class="fit-tab" onclick="filterFit('weak',this)">Weak Fit</button>
+  </div>
+  <span class="count-label" id="count-label"></span>
+</div>
+
+<div class="grid" id="job-grid"><div class="loading">⏳ Loading latest jobs…</div></div>
+
+<footer>Data from LinkedIn · Referral analysis via referral-finder skill · Auto-refreshes every 30 min</footer>
+
+<script>
+let allJobs = [];
+let currentFit = 'all';
+
+function initials(name) {
+  return name.split(' ').map(w => w[0]).join('').slice(0,2).toUpperCase();
+}
+
+function formatDate(iso) {
+  try {
+    return new Date(iso).toLocaleString('en-IN', { dateStyle:'medium', timeStyle:'short' });
+  } catch { return iso; }
+}
+
+async function loadJobs() {
+  const btn = document.getElementById('refresh-btn');
+  btn.classList.add('spinning');
+  btn.textContent = '⟳ Refreshing…';
+  try {
+    const r = await fetch('jobs.json?t=' + Date.now());
+    const data = await r.json();
+    allJobs = data.jobs || [];
+    document.getElementById('last-updated').textContent = formatDate(data.lastUpdated);
+    document.getElementById('total-badge').textContent = allJobs.length + ' listings';
+    applyFilters();
+  } catch(e) {
+    document.getElementById('job-grid').innerHTML = '<div class="empty">⚠️ Could not load jobs.json. Make sure the server is running from the dashboard folder.</div>';
+  } finally {
+    btn.classList.remove('spinning');
+    btn.textContent = '⟳ Refresh';
+  }
+}
+
+function renderReferralSection(j, idx) {
+  let html = '';
+  if (j.connected && j.connected.length > 0) {
+    html += `<div class="referral-block"><div class="ref-section-title">🟢 Already Connected — Reach out first</div>`;
+    j.connected.forEach(r => {
+      html += `<div class="ref-person">
+        <div class="ref-avatar connected-avatar">${initials(r.name)}</div>
+        <div class="ref-info"><div class="ref-name">${r.name}</div><div class="ref-role">${r.role||r.title||''}</div><div class="ref-hook">${r.hook||r.note||''}</div></div>
+        <a class="ref-link" href="${r.url}" target="_blank">Message →</a>
+      </div>`;
+    });
+    html += `</div>`;
+  }
+  if (j.cold && j.cold.length > 0) {
+    html += `<div class="referral-block"><div class="ref-section-title">🔵 Cold Connect — Reach out next</div>`;
+    j.cold.forEach(r => {
+      html += `<div class="ref-person">
+        <div class="ref-avatar cold-avatar">${initials(r.name)}</div>
+        <div class="ref-info"><div class="ref-name">${r.name}</div><div class="ref-role">${r.role||r.title||''}</div><div class="ref-hook">${r.hook||r.note||''}</div></div>
+        <a class="ref-link" href="${r.url}" target="_blank">Connect →</a>
+      </div>`;
+    });
+    html += `</div>`;
+  }
+  if (j.order && j.order.length > 0) {
+    html += `<div class="outreach-title">📋 Recommended Outreach Order</div>
+    <ol class="outreach-steps">${j.order.map(o=>`<li>${o}</li>`).join('')}</ol>`;
+  }
+  if (j.msgHook) {
+    html += `<div class="msg-hook"><div class="msg-hook-label">💬 Suggested Message for Top Contact</div>${j.msgHook}</div>`;
+  }
+  return html;
+}
+
+function renderCard(j, idx) {
+  const icons = { strong:'🟢', good:'🔵', partial:'🟡', weak:'🔴' };
+  return `
+    <div class="card" data-fit="${j.fit}">
+      <div class="fit-ribbon fit-${j.fit}">${icons[j.fit]||'🔵'} ${j.fitLabel}</div>
+      <div class="card-main">
+        <div class="card-header">
+          <div>
+            <div class="card-title">${j.title}</div>
+            <div class="card-company">${j.company}</div>
+          </div>
+          ${j.isNew ? '<span class="pill-new">🆕 New</span>' : ''}
+        </div>
+        <div class="card-meta">
+          <span>📍 ${j.location}</span>
+          <span>📅 ${j.posted}</span>
+          <span class="exp-tag">🎓 ${j.exp}</span>
+        </div>
+        <div class="card-comp">💰 ${j.comp}</div>
+      </div>
+      <a class="apply-btn" href="${j.url}" target="_blank">View &amp; Apply →</a>
+      <div class="tabs">
+        <button class="tab-btn active" onclick="switchTab(this,'fit-${idx}')">Fit Analysis</button>
+        <button class="tab-btn"        onclick="switchTab(this,'ref-${idx}')">Referral Strategy</button>
+      </div>
+      <div class="tab-content active" id="fit-${idx}">
+        <div class="sw-title">Strengths</div>
+        <ul class="sw-list strengths">${(j.strengths||[]).map(s=>`<li>${s}</li>`).join('')}</ul>
+        <div class="sw-title" style="margin-top:12px">Weaknesses / Gaps</div>
+        <ul class="sw-list gaps">${(j.gaps||[]).map(g=>`<li>${g}</li>`).join('')}</ul>
+      </div>
+      <div class="tab-content" id="ref-${idx}">${renderReferralSection(j, idx)}</div>
+    </div>`;
+}
+
+function switchTab(btn, id) {
+  const card = btn.closest('.card');
+  card.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  card.querySelectorAll('.tab-content').forEach(c=>c.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById(id).classList.add('active');
+}
+
+function filterFit(fit, btn) {
+  currentFit = fit;
+  document.querySelectorAll('.fit-tab').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  applyFilters();
+}
+
+function applyFilters() {
+  const q = document.getElementById('search-box').value.toLowerCase();
+  const filtered = allJobs.filter(j => {
+    const matchQ   = !q || j.title.toLowerCase().includes(q) || j.company.toLowerCase().includes(q);
+    const matchFit = currentFit === 'all' || j.fit === currentFit;
+    return matchQ && matchFit;
+  });
+  const grid = document.getElementById('job-grid');
+  grid.innerHTML = filtered.length
+    ? filtered.map((j,i) => renderCard(j, allJobs.indexOf(j))).join('')
+    : '<div class="empty">No jobs match your current filters.</div>';
+  document.getElementById('count-label').textContent = `Showing ${filtered.length} of ${allJobs.length}`;
+}
+
+// Load on start, then auto-refresh every 30 minutes
+loadJobs();
+setInterval(loadJobs, 30 * 60 * 1000);
+</script>
+</body>
+</html>

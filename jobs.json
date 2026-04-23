@@ -1,0 +1,836 @@
+{
+  "lastUpdated": "2026-04-19T21:49:07+05:30",
+  "_runMeta": {
+    "note": "Chrome (Claude in Chrome extension) disconnected again this run — LinkedIn guest API inaccessible. Fallback: Indeed MCP used; confirmed same 5 qualifying jobs as prior run (no new postings in last 30 min window). LinkedIn job ID found for Xactly APM (4313018708) — URL upgraded from Indeed to LinkedIn view URL. Xactly fit upgraded partial→good after confirming GoKwik no-code chatbot platform maps directly to mandatory Platform/Low Code requirement. 2 new cold contacts added for Xactly (Gaurav Pandey, Rinu Susan Jacob). 11 carryover jobs unchanged. Total: 16 jobs in dashboard.",
+    "source": "Indeed MCP (fallback) + WebSearch referral finder + carryover from prior runs",
+    "chromeStatus": "disconnected",
+    "jobsCarriedOver": 11,
+    "jobsAddedThisRun": 0,
+    "jobsUpdatedThisRun": 1,
+    "discardedThisRun": 5,
+    "discardedReasons": {
+      "InMobi Senior PM ML": "7+ years required",
+      "Nielsen PM II Enterprise": "6-12 years required",
+      "JumpCloud Staff PM SSO": "6+ years required",
+      "Accenture Product Owner": "15 years required",
+      "Locus.sh Senior PM": "Senior title, 6+ years implied"
+    }
+  },
+  "filters": {
+    "maxExperience": 5,
+    "location": "Bangalore, India",
+    "role": "Product Manager"
+  },
+  "jobs": [
+    {
+      "title": "Associate Product Manager (APM)",
+      "company": "Xactly Corp",
+      "location": "Bengaluru, Karnataka",
+      "posted": "April 15, 2026",
+      "comp": "Not disclosed",
+      "exp": "2-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4313018708/",
+      "isNew": false,
+      "fit": "good",
+      "fitLabel": "Good Fit",
+      "strengths": [
+        "GoKwik no-code chatbot platform ownership directly maps to the mandatory 'Platform and/or Low Code environments' requirement — this is the strongest skills alignment",
+        "3.5 years SaaS PM experience sits squarely in the 2-5 year window; APM→PM trajectory at NoBroker/GoKwik mirrors the Xactly career path",
+        "Intermediate SQL listed as a must-have — matches Shobhit's SQL proficiency used for product insights at GoKwik and NoBroker",
+        "AI/ML exposure from GoKwik LLM+RAG chatbot + Claude API matches the 'AI/ML within Vista ecosystem' good-to-have (Vista owns Xactly)",
+        "Client engagement experience: CIBIL integration at NoBroker and KwikEngage onboarding at GoKwik map to the 'working directly with clients to gather requirements' requirement"
+      ],
+      "gaps": [
+        "No Incentive Compensation Management or Sales Performance Management domain experience — core of what Xactly builds",
+        "Role is US-headquartered enterprise SaaS with a different product culture than Shobhit's consumer/startup background"
+      ],
+      "connected": [],
+      "cold": [
+        {
+          "name": "Gaurav Pandey",
+          "role": "Product-related role at Xactly Corp Bengaluru",
+          "company": "Xactly Corp",
+          "url": "https://www.linkedin.com/in/gaurav-pandey-64b67b9/",
+          "hook": "Xactly Corp Bengaluru team member — good cold contact for understanding the Bengaluru PM team structure and application process"
+        },
+        {
+          "name": "Rinu Susan Jacob",
+          "role": "Technical Program Manager at Xactly Corp Bengaluru",
+          "company": "Xactly Corp",
+          "url": "https://www.linkedin.com/in/rinu-susan-jacob-1a234012b/",
+          "hook": "TPM at Xactly Corp Bengaluru — cross-functional partner to PM team; good contact for understanding team culture and whether APM background maps to the open role"
+        },
+        {
+          "name": "Nisha B",
+          "role": "Product Manager at Xactly Corp Bengaluru",
+          "company": "Xactly Corp",
+          "url": "https://www.linkedin.com/in/nisha-b-4955a4278/",
+          "hook": "PM at Xactly Corp Bengaluru — valuable cold contact for team culture, interview format, and whether APM role is right level for 3.5 yrs experience"
+        }
+      ],
+      "order": [
+        "1. Nisha B — PM at Xactly Bengaluru, best cold contact for role-level intel and application process",
+        "2. Gaurav Pandey — secondary cold contact for team structure context",
+        "3. Rinu Susan Jacob — TPM for cross-functional team intel"
+      ],
+      "msgHook": "Hi Nisha, I'm Shobhit — PM at GoKwik where I build LLM+RAG AI chatbots and own the no-code chatbot platform, with 3.5 years of SaaS PM experience. I came across the APM opening at Xactly Corp and the Platform/Low Code requirement is a direct match to my no-code platform work. Would love your take on the Bengaluru team and whether the APM role is the right level for someone with my experience."
+    },
+    {
+      "title": "Product Manager 1",
+      "company": "PRODUCTNOVA",
+      "location": "Bengaluru, Karnataka (100% onsite — BTM 4th Stage)",
+      "posted": "April 16, 2026",
+      "comp": "₹7,00,000 – ₹9,00,000 per year",
+      "exp": "3+ years",
+      "url": "https://to.indeed.com/aabft9t9frh7",
+      "isNew": false,
+      "fit": "good",
+      "fitLabel": "Good Fit",
+      "strengths": [
+        "Startup experience at GoKwik (high-growth D2C ecommerce) matches PRODUCTNOVA's preference for startup/technology-driven environment",
+        "E2E product lifecycle ownership: KwikEngage app and NoBroker partner app from concept to launch mirrors the 'E2E product development lifecycle' requirement",
+        "A/B testing, product roadmaps, and user research experience directly match stated requirements",
+        "GoKwik AI/LLM integrations demonstrate the tech-savvy PM requirement and comfort working alongside engineering teams",
+        "Market analysis and product ideation skills (Convozen.AI NLP at NoBroker, CIBIL integration) show ability to identify and build for unmet needs"
+      ],
+      "gaps": [
+        "B.Tech in Chemical Engineering (not CS/IT as preferred in the job description — application question asks about coding expertise)",
+        "Limited coding/programming depth may be a flag given the 'interest and experience in coding' application question",
+        "Compensation band (₹7-9L) is well below current market rate for 3.5 years PM experience — likely a step back in comp"
+      ],
+      "connected": [],
+      "cold": [],
+      "order": [
+        "1. Apply directly — small startup, direct application reviewed by founders/hiring manager",
+        "2. Mention coding projects/prototypes if any; address the CS/engineering background gap in cover letter"
+      ],
+      "msgHook": "Applying directly to PRODUCTNOVA — small startup with no identifiable LinkedIn contacts found. Note the ₹7-9L comp band is significantly below market for 3.5 yrs PM experience; evaluate compensation vs startup equity opportunity."
+    },
+    {
+      "title": "Product Manager",
+      "company": "Motorola Solutions",
+      "location": "Bengaluru, Karnataka",
+      "posted": "February 27, 2026",
+      "comp": "Not disclosed",
+      "exp": "3 yrs PM + 5 yrs industry (total ~5 years minimum)",
+      "url": "https://to.indeed.com/aa6fw2q8txzs",
+      "isNew": false,
+      "fit": "weak",
+      "fitLabel": "Weak Fit",
+      "strengths": [
+        "3+ years PM experience meets the PM-specific requirement",
+        "Demonstrated success shipping cross-functional products (NoBroker partner app, GoKwik KwikEngage) aligns with the collaborative delivery model"
+      ],
+      "gaps": [
+        "Role requires 5 years of total industry experience — Shobhit has ~3.5 years (Oct 2022–present), falling short",
+        "No cloud platform experience (Kubernetes, virtualization, server hardware, enterprise infrastructure) — explicitly listed as a basic requirement",
+        "No public safety, law enforcement, or mission-critical communications domain experience — core of what Motorola Solutions builds",
+        "Enterprise B2G (government/public safety) is a very different product culture from consumer/startup SaaS background"
+      ],
+      "connected": [],
+      "cold": [
+        {
+          "name": "Bharat Palliyil",
+          "role": "Product Manager at Motorola Solutions",
+          "company": "Motorola Solutions",
+          "url": "https://www.linkedin.com/in/bharat-palliyil/",
+          "hook": "PM at Motorola Solutions — cold contact to understand if 3.5 years experience would be considered for a role requiring 5 years industry experience"
+        },
+        {
+          "name": "Prakhar Tripathi",
+          "role": "Product Manager at Motorola Solutions",
+          "company": "Motorola Solutions",
+          "url": "https://www.linkedin.com/in/iprakhar/",
+          "hook": "PM at Motorola Solutions Bengaluru — can share perspective on whether the cloud platform PM role accepts consumer/SaaS backgrounds"
+        }
+      ],
+      "order": [
+        "1. Low priority given weak domain and experience fit",
+        "2. If pursuing: Prakhar Tripathi or Bharat Palliyil for candid role-fit assessment before applying"
+      ],
+      "msgHook": "Low priority role — significant domain mismatch (enterprise public safety cloud vs consumer/SaaS) and experience gap. Consider skipping in favour of higher-fit opportunities unless Motorola Solutions' cloud engineering track is of specific interest."
+    },
+    {
+      "title": "Senior Growth Product Manager",
+      "company": "Leap Finance",
+      "location": "Bengaluru, Karnataka",
+      "posted": "August 21, 2025",
+      "comp": "Not disclosed (Series C startup; Jungle Ventures, Sequoia India backed)",
+      "exp": "4+ years",
+      "url": "https://to.indeed.com/aa4hcyntpd8h",
+      "isNew": false,
+      "fit": "partial",
+      "fitLabel": "Partial Fit",
+      "strengths": [
+        "GoKwik AI chatbot (LLMs+RAG, Claude API) directly matches Leap's 'Hands-On AI Application' requirement — they explicitly call out Anthropic/OpenAI integration experience",
+        "CIBIL integration at NoBroker (18% conversion lift) demonstrates growth/conversion product work in fintech-adjacent domain — Leap is edtech+fintech",
+        "Convozen.AI NLP integration (10% sales boost) and A/B testing at NoBroker shows experimentation and growth mindset",
+        "KwikEngage no-code platform shipped at GoKwik could be positioned as a 0-to-1 consumer product launch"
+      ],
+      "gaps": [
+        "Role requires 4+ years, Shobhit has ~3.5 years — borderline, with the 'Senior' title making this a reach",
+        "No proven 0-to-1 consumer product scaled to 100K+ DAUs/downloads — Leap explicitly wants proof of this scale milestone",
+        "No edtech experience (Leap's primary vertical is study abroad education financing)",
+        "Posting is from August 2025 — over 8 months old; verify role is still actively accepting applications"
+      ],
+      "connected": [],
+      "cold": [
+        {
+          "name": "Swapnil Agarwal",
+          "role": "Product Manager at Leap Finance",
+          "company": "Leap Finance",
+          "url": "https://www.linkedin.com/in/swapnilag/",
+          "hook": "PM at Leap Finance Bengaluru — good cold contact to understand if role is still active (posted Aug 2025) and what the growth PM team looks like"
+        },
+        {
+          "name": "Abhyuday Sharma",
+          "role": "Product Manager at Leap",
+          "company": "Leap Finance",
+          "url": "https://www.linkedin.com/in/abhyuday506/",
+          "hook": "PM at Leap Bengaluru — can provide candid intel on team structure, growth product scope, and whether 3.5 years experience is competitive for the Senior Growth PM role"
+        }
+      ],
+      "order": [
+        "1. First verify role is still active — posting is 8 months old",
+        "2. Swapnil Agarwal — cold contact to check role status and team context",
+        "3. Abhyuday Sharma — secondary cold outreach for interview format and growth PM scope at Leap"
+      ],
+      "msgHook": "Hi Swapnil, I'm Shobhit — PM at GoKwik where I've built LLM+RAG AI chatbots (Claude API, 77% automation) and own the no-code product platform. I came across the Senior Growth PM role at Leap Finance and wanted to check if the position is still active. My growth and AI product background seems well-aligned with what Leap is building — would love to hear about the team and what you look for in growth PM candidates."
+    },
+    {
+      "title": "Product Manager II – Monetization",
+      "company": "Meesho",
+      "location": "Bengaluru, Karnataka",
+      "posted": "February 27, 2026",
+      "comp": "Not disclosed (Glassdoor PM II at Meesho avg ~₹30-40L)",
+      "exp": "4+ years",
+      "url": "https://to.indeed.com/aas6nbjtzfyf",
+      "isNew": false,
+      "fit": "partial",
+      "fitLabel": "Partial Fit",
+      "strengths": [
+        "Consumer internet background: NoBroker is a high-traffic consumer platform, and GoKwik works with D2C ecommerce brands — both adjacent to Meesho's Bharat commerce focus",
+        "A/B experimentation and data-driven decisions explicitly match Meesho's 'A/B experimentation' requirement",
+        "Cross-functional leadership: led eng/design/analytics/ops at NoBroker and GoKwik, matching Meesho's cross-functional ownership model",
+        "IIT Kanpur alumni cluster visible in Meesho product (Pranjal Gautam, Tanya Batra) — strong alumni referral pathway"
+      ],
+      "gaps": [
+        "4+ years required; Shobhit has ~3.5 years — slight experience gap (borderline)",
+        "No e-commerce/marketplace or seller-side product experience — Monetization PM at Meesho likely owns seller fees, ad products, or pricing models",
+        "GoKwik is B2B (serving brands), not B2C direct seller; Meesho's core is individual reseller-led commerce in Tier 2/3/4 India"
+      ],
+      "connected": [
+        {
+          "name": "Pranjal Gautam",
+          "role": "Product at Meesho (IIT Kanpur alumnus)",
+          "company": "Meesho",
+          "url": "https://www.linkedin.com/in/pranjal-gautam-iitk/",
+          "hook": "IIT Kanpur alumnus currently in product at Meesho — dual alumni connection is the warmest possible hook; can advise on PM II levelling for 3.5 years experience and forward your profile to the hiring team"
+        },
+        {
+          "name": "Tanya Batra",
+          "role": "Product (ex-Meesho, now YouTube) — IIT Kanpur",
+          "company": "Meesho (alumna)",
+          "url": "https://www.linkedin.com/in/tanya-batra-562609a4/",
+          "hook": "IIT Kanpur alumna with Meesho product experience — can provide candid intel on PM II interview process and what Meesho looks for in Monetization PMs"
+        }
+      ],
+      "cold": [
+        {
+          "name": "Aman Agarwal",
+          "role": "Associate Product Manager at Meesho",
+          "company": "Meesho",
+          "url": "https://www.linkedin.com/in/amanagarwal3009/",
+          "hook": "APM at Meesho Bengaluru — useful for understanding the PM culture and interview format at Meesho"
+        },
+        {
+          "name": "Rohit Venkat Kancherla",
+          "role": "Product Manager at Meesho",
+          "company": "Meesho",
+          "url": "https://www.linkedin.com/in/rohit-venkat-kancherla-a7387b7b/",
+          "hook": "PM at Meesho specialising in ecommerce product strategies — good cold contact for Monetization team context and PM II role scope"
+        }
+      ],
+      "order": [
+        "1. Pranjal Gautam — IIT Kanpur alumnus, warmest connection — lead with alumni hook and ask for referral/levelling guidance",
+        "2. Tanya Batra — IIT Kanpur alumna with Meesho PM experience — second warm alumni ask for interview and team intel",
+        "3. Rohit Venkat Kancherla — ecommerce PM cold contact for Monetization charter context",
+        "4. Aman Agarwal — APM cold contact for application process intel"
+      ],
+      "msgHook": "Hi Pranjal, I'm Shobhit — IIT Kanpur ChemE 2022 and currently PM at GoKwik where I build LLM+RAG AI chatbots and own the no-code chatbot platform. I came across the PM II – Monetization opening at Meesho and your profile stood out as a fellow IITK alum on the product team. Would love your take on whether 3.5 years of PM experience is competitive for PM II here, and whether you'd be open to sharing my profile with the hiring team!"
+    },
+    {
+      "title": "Associate Product Manager I",
+      "company": "Meesho",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "Active listing (rolling hire, confirmed April 2026)",
+      "comp": "₹10-20L estimated (Glassdoor APM band at Meesho)",
+      "exp": "1-2 years (Shobhit slightly overqualified at 3.5 years — risk of re-levelling to PM I on screening)",
+      "url": "https://www.linkedin.com/jobs/view/3747014178/",
+      "isNew": false,
+      "fit": "partial",
+      "fitLabel": "Partial Fit",
+      "strengths": [
+        "GoKwik D2C ecommerce context closely mirrors Meesho's SMB-seller marketplace — both are commerce-first, Bharat-focused platforms",
+        "SQL proficiency and data-driven product decisions match Meesho's explicit 'Advanced SQL and Advanced Excel' requirements for APMs",
+        "End-to-end product ownership at NoBroker (partner app, 28% delay reduction) and GoKwik (KwikEngage app) shows ability to ship in high-ambiguity, cross-functional environments",
+        "IIT Kanpur B.Tech is a strong pipeline signal — Meesho has a visible IITK alumni cluster in product (Pranjal Gautam, Khushboo Sachdeva, and others)"
+      ],
+      "gaps": [
+        "3.5 years of experience likely overqualified for APM I (1-2 year band) — may be screened out or asked to apply for PM I instead",
+        "No social commerce or reseller-marketplace experience — Meesho's core is individual seller-led distribution in Tier 2/3/4 India (very different from GoKwik's D2C brand lens)",
+        "No MBA (Meesho has a mix of IIT and IIM product hires; not a hard filter but common in the peer cohort)"
+      ],
+      "connected": [
+        {
+          "name": "Pranjal Gautam",
+          "role": "Product at Meesho (IIT Kanpur alumnus)",
+          "company": "Meesho",
+          "url": "https://www.linkedin.com/in/pranjal-gautam-iitk/",
+          "hook": "IIT Kanpur alumnus currently at Meesho — dual alumni connection makes this the warmest referral ask; can advise on levelling (APM I vs PM I) and pass your resume to hiring team"
+        }
+      ],
+      "cold": [
+        {
+          "name": "Swapnil Agrawal",
+          "role": "Associate Product Manager II at Meesho",
+          "company": "Meesho",
+          "url": "https://www.linkedin.com/in/swapnil-agrawal-6b597114a/",
+          "hook": "APM II at Meesho Bengaluru — good cold contact for candid intel on APM application process, levelling, and what Meesho looks for in lateral hires"
+        },
+        {
+          "name": "Bharat Kashyap",
+          "role": "Product Manager II at Meesho",
+          "company": "Meesho",
+          "url": "https://www.linkedin.com/in/bharatk42/",
+          "hook": "PM II at Meesho from IIT BHU — fellow IIT alumnus and senior PM; good contact for understanding team structure and which charters are actively hiring"
+        }
+      ],
+      "order": [
+        "1. Pranjal Gautam — IIT Kanpur alumnus at Meesho, warmest connection — lead with alumni hook and ask for levelling guidance",
+        "2. Bharat Kashyap — fellow IIT alumnus (IIT BHU) and PM II — secondary warm outreach for team and charter intel",
+        "3. Swapnil Agrawal — APM II cold contact for process and interview format intel"
+      ],
+      "msgHook": "Hi Pranjal, I'm Shobhit — IIT Kanpur ChemE 2022 and currently PM at GoKwik where I build LLM+RAG AI chatbots and own the no-code chatbot platform. I came across the APM I opening at Meesho and noticed you as a fellow IITK alum on the team. Given my 3.5 years of PM experience in D2C ecommerce, I'd love your perspective on levelling (APM I vs PM I) and whether you'd be open to sharing my resume with the hiring team!"
+    },
+    {
+      "title": "Product Manager I",
+      "company": "Swiggy",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "Active listing (confirmed April 2026 via Instahyre and Swiggy careers)",
+      "comp": "₹15-25L estimated (Glassdoor PM I at Swiggy avg ~₹23L)",
+      "exp": "2-4 years",
+      "url": "https://www.linkedin.com/company/swiggy-in/jobs/",
+      "isNew": false,
+      "fit": "partial",
+      "fitLabel": "Partial Fit",
+      "strengths": [
+        "3.5 years PM experience squarely within Swiggy's 2-4 year PM I window; APM → PM trajectory at NoBroker/GoKwik mirrors Swiggy's structured PM ladder",
+        "A/B testing and SQL-driven product decisions match Swiggy's data-obsessed, ML-heavy product culture across 500+ cities and 150K+ restaurant partners",
+        "GoKwik AI chatbot (77% automation, LLMs+RAG) is relevant to Swiggy's Central AI team mandate and Forward Deployed AI engineer program embedding AI across all pods",
+        "Consumer product ownership (KwikEngage app, NoBroker partner app) aligns with Swiggy's consumer-first, convenience-platform philosophy"
+      ],
+      "gaps": [
+        "No food delivery, quick commerce (Instamart), or logistics product experience — Swiggy's core categories require domain ramp-up",
+        "Swiggy is deeply ML-first; no direct experience working with recommendation engines, demand forecasting, or supply-side ML models",
+        "No restaurant-partner or supply-chain product experience — a significant portion of Swiggy's PM I roles are supply-facing"
+      ],
+      "connected": [
+        {
+          "name": "Abhishek Kala",
+          "role": "Product Manager at Swiggy Instamart (IIT Kanpur alumnus)",
+          "company": "Swiggy",
+          "url": "https://www.linkedin.com/in/abhishekkala31/",
+          "hook": "IIT Kanpur alumnus and PM at Swiggy Instamart — dual alumni connection is the warmest possible referral hook; best positioned to flag your profile to the hiring team"
+        },
+        {
+          "name": "Arijeet Roy",
+          "role": "Associate Product Manager at Swiggy (IIT Kanpur alumnus)",
+          "company": "Swiggy",
+          "url": "https://www.linkedin.com/in/arijeet-roy-11076794/",
+          "hook": "IIT Kanpur alumnus and APM at Swiggy — warm alumni connection; can share candid intel on PM I application process and what interviewers look for"
+        }
+      ],
+      "cold": [
+        {
+          "name": "Sreeram Sridhar",
+          "role": "AI Product Manager at Swiggy (Central AI Team)",
+          "company": "Swiggy",
+          "url": "https://www.linkedin.com/in/sreeram-sridhar/",
+          "hook": "AI PM on Swiggy's Central AI team in Bengaluru — directly relevant to your LLM/AI product background; good cold contact to understand how AI PMs are positioned within Swiggy's org"
+        },
+        {
+          "name": "Manjunath Rao",
+          "role": "Product Manager I at Swiggy",
+          "company": "Swiggy",
+          "url": "https://www.linkedin.com/in/manjunath-rao-82801b105/",
+          "hook": "PM I at Swiggy Bengaluru — same target level; good candid source for day-to-day role scope, interview format, and what differentiates PM I candidates at Swiggy"
+        }
+      ],
+      "order": [
+        "1. Abhishek Kala — IIT Kanpur + Swiggy Instamart PM, warmest connection — lead with alumni hook",
+        "2. Arijeet Roy — IIT Kanpur + APM at Swiggy, second warm alumni ask for process intel",
+        "3. Sreeram Sridhar — AI PM cold contact, AI angle creates natural opening given GoKwik background",
+        "4. Manjunath Rao — PM I cold contact for role scope and interview preparation"
+      ],
+      "msgHook": "Hi Abhishek, I'm Shobhit — fellow IIT Kanpur alum (ChemE 2022) and currently PM at GoKwik where I've built LLM+RAG AI chatbot products (77% automation) and own the no-code chatbot platform. I came across the PM I opening at Swiggy and your name stood out as an IITK grad on the Instamart product team. Would love to hear about your experience and whether you'd be open to sharing my resume with the hiring team!"
+    },
+    {
+      "title": "Product Manager – Customer Experience (AI & Platform)",
+      "company": "super.money",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "~2-3 weeks ago (early April 2026)",
+      "comp": "Not disclosed",
+      "exp": "2-4 years",
+      "url": "https://www.linkedin.com/company/getsupermoney/jobs/",
+      "isNew": false,
+      "fit": "good",
+      "fitLabel": "Good Fit",
+      "strengths": [
+        "Built LLM+RAG AI chatbot at GoKwik achieving 77% automation — directly mirrors the autonomous AI systems and voice-to-voice support this role demands",
+        "Used Claude API for product insights at GoKwik — hands-on agentic AI workflow experience that matches super.money's CX-AI mandate",
+        "CIBIL credit integration at NoBroker (18% conversion lift) shows fintech product intuition and comfort with complex financial data flows",
+        "No-code chatbot platform ownership at GoKwik aligns with building human-in-the-loop routing and WhatsApp intervention workflows (MoEngage/Gupshup)"
+      ],
+      "gaps": [
+        "No direct customer support or CX platform ownership — role explicitly seeks 'obsession' with support experience",
+        "GoKwik is D2C ecommerce not fintech UPI/lending — domain switch may require quick ramp-up on financial product regulations"
+      ],
+      "connected": [
+        {
+          "name": "Kaushik Mukherjee",
+          "role": "Product / Growth at super.money",
+          "company": "super.money",
+          "url": "https://www.linkedin.com/in/kaushikm21/",
+          "hook": "Internal product contact at super.money Bengaluru — best positioned to forward your profile to the CX-AI hiring team"
+        }
+      ],
+      "cold": [
+        {
+          "name": "Deepak Patil",
+          "role": "CS Program Manager at super.money",
+          "company": "super.money",
+          "url": "https://www.linkedin.com/in/deepak-patil-00155196/",
+          "hook": "CS Program Manager at super.money — aligned with the CX team that this PM-AI role serves; useful for domain context"
+        },
+        {
+          "name": "Arya Desai",
+          "role": "Product at super.money",
+          "company": "super.money",
+          "url": "https://www.linkedin.com/in/aryadesai01/",
+          "hook": "Product team member at super.money — good cold contact for understanding team structure and current hiring timeline"
+        }
+      ],
+      "order": [
+        "1. Kaushik Mukherjee — closest internal product contact, best to forward resume to hiring team",
+        "2. Arya Desai — product team intel on role scope and culture",
+        "3. Deepak Patil — CX domain alignment, useful for secondary outreach"
+      ],
+      "msgHook": "Hi Kaushik, I'm Shobhit — B.Tech from IIT Kanpur and currently PM at GoKwik where I've been building LLM+RAG-powered AI chatbots (77% automation) using the Claude API. I came across the PM – Customer Experience (AI & Platform) role at super.money and think my agentic AI and fintech product background is a strong match. Would love to hear about the team and culture — happy to share my resume if helpful!"
+    },
+    {
+      "title": "Associate Product Manager",
+      "company": "super.money",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "~2-3 weeks ago (early April 2026)",
+      "comp": "Not disclosed",
+      "exp": "Not stated (APM role, typically 0-2 years; Shobhit may negotiate PM title)",
+      "url": "https://www.linkedin.com/company/getsupermoney/jobs/",
+      "isNew": false,
+      "fit": "good",
+      "fitLabel": "Good Fit",
+      "strengths": [
+        "3.5 years of combined APM+PM experience at NoBroker and GoKwik — well above APM baseline, signals strong trajectory",
+        "Shipped CIBIL integration (18% conversion lift) and AI chatbot automation (77%) — high-impact, quantified ownership rare in APM pools",
+        "AI/ML + SQL + A/B testing skills match super.money's data-driven, LLM-centric product culture",
+        "IIT Kanpur B.Tech is a strong trust signal at Flipkart-backed fintechs like super.money"
+      ],
+      "gaps": [
+        "3.5 years of experience may be over-qualified for APM — worth negotiating for PM title on application",
+        "No MBA (valued at some fintech APM programs; not a hard requirement at super.money based on job descriptions)"
+      ],
+      "connected": [
+        {
+          "name": "Kaushik Mukherjee",
+          "role": "Product / Growth at super.money",
+          "company": "super.money",
+          "url": "https://www.linkedin.com/in/kaushikm21/",
+          "hook": "Internal contact; best placed to advise on APM vs PM levelling for 3.5 years experience and to flag your profile to the team"
+        }
+      ],
+      "cold": [
+        {
+          "name": "Arya Desai",
+          "role": "Product at super.money",
+          "company": "super.money",
+          "url": "https://www.linkedin.com/in/aryadesai01/",
+          "hook": "Product team member — can clarify whether 3.5 years experience would be levelled as APM or PM at super.money"
+        }
+      ],
+      "order": [
+        "1. Kaushik Mukherjee — ask about levelling for your experience band first",
+        "2. Arya Desai — secondary product intel on role scope"
+      ],
+      "msgHook": "Hi Kaushik, I'm Shobhit — IIT Kanpur B.Tech and PM at GoKwik (LLMs, RAG, agentic AI). I noticed super.money is hiring APMs and also PMs for the CX-AI platform. Given my 3.5 years of PM experience, would love your take on the right level to target and whether there's a fit — happy to share my resume!"
+    },
+    {
+      "title": "Associate Product Manager",
+      "company": "Juspay",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "Open / rolling (active on juspay.io/careers and LinkedIn)",
+      "comp": "₹18-22L estimated (Glassdoor APM band)",
+      "exp": "Not stated (APM role — freshers and lateral hires welcome per juspay.io/careers/DEV01)",
+      "url": "https://www.linkedin.com/company/juspay-technologies/jobs/",
+      "isNew": false,
+      "fit": "partial",
+      "fitLabel": "Partial Fit",
+      "strengths": [
+        "CIBIL credit check integration at NoBroker (18% conversion lift) shows payments-adjacent product work and comfort with financial data",
+        "IIT Kanpur B.Tech is a strong cultural fit — Juspay explicitly values top-engineering-institute graduates",
+        "SQL, A/B testing, and end-to-end product analytics match Juspay's deeply data-driven PM culture",
+        "NoBroker partner app delivery (28% delay reduction) demonstrates ability to ship cross-functional products under tight deadlines"
+      ],
+      "gaps": [
+        "Juspay is deep payments infrastructure (SDK orchestration, gateway abstraction, payment rails) — no direct fintech infra product experience",
+        "3.5 years total experience may feel over-levelled for APM; PM role requires 3-7 years (upper end excluded by task filter)",
+        "No MBA (several Juspay PMs hold IIM degrees — not a hard requirement but common in the peer group)"
+      ],
+      "connected": [
+        {
+          "name": "Pankhudi Jain",
+          "role": "Product Manager at Juspay",
+          "company": "Juspay",
+          "url": "https://in.linkedin.com/in/pankhudi-jain-13013989",
+          "hook": "IIT Kanpur alumna and PM at Juspay — dual alumni connection makes this the warmest possible referral ask"
+        },
+        {
+          "name": "Piyush Kumar Begwani",
+          "role": "Product Manager – Payout at Juspay",
+          "company": "Juspay",
+          "url": "https://www.linkedin.com/in/piyushkumarbegwani/",
+          "hook": "IIT Kanpur MBA + PM building Instant Refunds and Credit Card Bill Pay at Juspay — warm alumni connection with domain relevance"
+        }
+      ],
+      "cold": [
+        {
+          "name": "Aditya Gupta",
+          "role": "Product Manager 1 at Juspay",
+          "company": "Juspay",
+          "url": "https://www.linkedin.com/in/aditya-gupta-1b12b4118/",
+          "hook": "PM1 at Juspay, ex-Vodafone Idea payments — similar lateral trajectory; good for candid intel on APM application process"
+        },
+        {
+          "name": "Vivek Vikram",
+          "role": "Product Manager at Juspay",
+          "company": "Juspay",
+          "url": "https://www.linkedin.com/in/vivek-vikram/",
+          "hook": "PM at Juspay with banking/payments background — useful cold contact to understand what Juspay looks for in lateral PM hires"
+        }
+      ],
+      "order": [
+        "1. Pankhudi Jain — IIT Kanpur alumna, warmest connection — lead with alumni hook",
+        "2. Piyush Kumar Begwani — IIT Kanpur + Payout domain match — second warm ask",
+        "3. Aditya Gupta — PM1, good for process and interview intel",
+        "4. Vivek Vikram — cold, useful for payments domain prep"
+      ],
+      "msgHook": "Hi Pankhudi, I'm Shobhit — fellow IIT Kanpur alum (ChemE 2022) currently PM at GoKwik. I came across the APM opening at Juspay and your name stood out as a IITK grad on the product team. My background spans payments-adjacent fintech (CIBIL integration at NoBroker, 18% conversion lift) and AI product work (LLM chatbot at GoKwik, 77% automation) — would love to hear about your experience and whether there's a fit. Open to a quick 15-minute chat?"
+    },
+    {
+      "title": "Product Manager",
+      "company": "Groww",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "~recent (active on LinkedIn, ~35 open roles at Groww)",
+      "comp": "Not disclosed",
+      "exp": "3-6 years (included: max is 6, not explicitly 6+; Shobhit has 3.5 years)",
+      "url": "https://in.linkedin.com/company/groww.in/jobs/",
+      "isNew": false,
+      "fit": "partial",
+      "fitLabel": "Partial Fit",
+      "strengths": [
+        "SQL proficiency and A/B testing experience match Groww's data-heavy PM culture across investing and wealth products",
+        "CIBIL integration at NoBroker shows understanding of financial data and compliance-adjacent product work",
+        "3.5 years of PM experience sits within Groww's stated 3-6 year window",
+        "Roadmap ownership and Agile delivery skills align with Groww's structured quarterly product planning"
+      ],
+      "gaps": [
+        "No direct investing, trading, mutual funds, or wealth management product experience — core of what Groww builds",
+        "AI/chatbot work from GoKwik is not a primary requirement for Groww's current investment product portfolio",
+        "No MBA (frequently valued in consumer fintech PM roles at Groww's scale of 50M+ users)"
+      ],
+      "connected": [
+        {
+          "name": "Ajayraj Singh",
+          "role": "Product Manager at Groww",
+          "company": "Groww",
+          "url": "https://www.linkedin.com/in/ajayraj-singh-269748156/",
+          "hook": "IIT Kanpur alumnus and PM at Groww — warmest referral connection given shared alma mater"
+        }
+      ],
+      "cold": [
+        {
+          "name": "Akash Pareek",
+          "role": "Product Manager at Groww",
+          "company": "Groww",
+          "url": "https://in.linkedin.com/in/akash-pareek-014017105",
+          "hook": "PM at Groww India — good cold contact for team structure, open PM tracks, and interview format intel"
+        }
+      ],
+      "order": [
+        "1. Ajayraj Singh — IIT Kanpur, warmest connection — lead with alumni hook",
+        "2. Akash Pareek — cold PM contact for role and process intel"
+      ],
+      "msgHook": "Hi Ajayraj, I'm Shobhit — fellow IIT Kanpur alum (ChemE 2022), currently PM at GoKwik. I noticed Groww is hiring PMs and your name came up as a IITK grad on the product team. My background is in fintech-adjacent product (CIBIL integration at NoBroker, 18% conversion lift) and AI product (LLM chatbot at GoKwik, 77% automation) — would love to hear what the PM role at Groww looks like day-to-day and if there's a potential fit. Open to a quick chat!"
+    },
+    {
+      "title": "Product Manager",
+      "company": "Pine Labs",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "~recent (active on LinkedIn and Instahyre — 38 open Pine Labs roles on LinkedIn April 2026)",
+      "comp": "Not disclosed",
+      "exp": "2-6 years (included: max is 6, not explicitly 6+; Shobhit has 3.5 years)",
+      "url": "https://in.linkedin.com/company/pinelabs/jobs/",
+      "isNew": false,
+      "fit": "partial",
+      "fitLabel": "Partial Fit",
+      "strengths": [
+        "NoBroker CIBIL integration and partner app delivery demonstrate comfort with fintech-adjacent B2B product work",
+        "B2C product ownership at GoKwik (KwikEngage app) shows end-to-end delivery skills across consumer-facing surfaces",
+        "SQL and data analytics skills match Pine Labs' merchant-data-driven product decisions",
+        "3.5 years experience sits solidly within Pine Labs' 2-6 year window"
+      ],
+      "gaps": [
+        "Pine Labs is primarily merchant POS and offline-commerce payments — no retail or merchant-facing payments product experience",
+        "No prior exposure to POS systems, enterprise merchant tooling, or acquiring-side fintech",
+        "AI product experience from GoKwik is not a primary differentiator for Pine Labs' current POS-focused roadmap"
+      ],
+      "connected": [
+        {
+          "name": "Isha Agrawal",
+          "role": "Associate Product Manager at Pine Labs",
+          "company": "Pine Labs",
+          "url": "https://www.linkedin.com/in/ishaagrawal2609/",
+          "hook": "IIT Kanpur alumna and APM at Pine Labs — warmest possible referral contact given shared alma mater"
+        },
+        {
+          "name": "Kaustubh Dixit",
+          "role": "Product Manager at Pine Labs",
+          "company": "Pine Labs",
+          "url": "https://www.linkedin.com/in/kaustubh-dixit-8038bb171/",
+          "hook": "PM at Pine Labs Bengaluru — useful for understanding team culture, hiring bar, and which PM tracks are actively open"
+        }
+      ],
+      "cold": [],
+      "order": [
+        "1. Isha Agrawal — IIT Kanpur alumna, warmest connection — lead with alumni hook",
+        "2. Kaustubh Dixit — PM for team and role intel"
+      ],
+      "msgHook": "Hi Isha, I'm Shobhit — IIT Kanpur ChemE 2022 and currently PM at GoKwik. Your name came up as a fellow IITK alumna on Pine Labs' product team — I noticed an open PM role and wanted to reach out. My background spans fintech-adjacent product (CIBIL integration at NoBroker) and AI product work (LLM chatbot at GoKwik, 77% automation). Would love to hear about the role and team culture, and happy to share my resume if there's a potential fit!"
+    },
+    {
+      "title": "Product Manager",
+      "company": "PhonePe",
+      "location": "Bangalore Urban, Karnataka, India",
+      "posted": "~2 weeks ago (April 2026)",
+      "comp": "₹22-40L estimated (Glassdoor: avg ₹30L for PM at PhonePe Bangalore)",
+      "exp": "2-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4395965574/",
+      "isNew": false,
+      "fit": "partial",
+      "fitLabel": "Partial Fit",
+      "strengths": [
+        "Consumer product ownership at GoKwik (KwikEngage app with no-code chatbot) and NoBroker (partner app, CIBIL integration) maps to PhonePe's consumer-first fintech culture",
+        "3.5 years experience squarely within 2-5 year window; trajectory from APM to PM mirrors PhonePe's typical PM career path",
+        "A/B testing and SQL-driven decisions match PhonePe's data-obsessed product culture (100M+ users, high-frequency transactions)",
+        "GoKwik AI chatbot with 77% automation shows ownership of complex technical integrations — relevant for PhonePe's payments AI initiatives"
+      ],
+      "gaps": [
+        "No direct payments or UPI product experience — PhonePe's core is digital payments, financial services, and insurance",
+        "No MBA (many PhonePe PMs hold IIM degrees; not a hard requirement but common at senior levels)",
+        "GoKwik is ecommerce checkout — domain shift to consumer fintech/payments requires ramp-up on RBI regulations and payment rails"
+      ],
+      "connected": [
+        {
+          "name": "Somesh Kumar",
+          "role": "Fraud Risk at PhonePe",
+          "company": "PhonePe",
+          "url": "https://www.linkedin.com/in/somesh-kumar-409543115/",
+          "hook": "IIT Kanpur alumnus currently at PhonePe — shared alma mater makes this a warm first-degree referral ask"
+        },
+        {
+          "name": "Divyanshu Verma",
+          "role": "Associate Director at PhonePe",
+          "company": "PhonePe",
+          "url": "https://www.linkedin.com/in/divyanshu-verma-3b6064bb/",
+          "hook": "IIT Kanpur alumnus and Associate Director at PhonePe — senior referral contact who can route resume directly to hiring managers"
+        }
+      ],
+      "cold": [
+        {
+          "name": "Aditya Jain",
+          "role": "Product Manager at PhonePe",
+          "company": "PhonePe",
+          "url": "https://www.linkedin.com/in/adityajain88/",
+          "hook": "PM at PhonePe Bengaluru — good cold contact to understand open PM charters and interview format"
+        },
+        {
+          "name": "Rohit Karande",
+          "role": "Product Manager at PhonePe",
+          "company": "PhonePe",
+          "url": "https://www.linkedin.com/in/rohit-karande-772a4b169/",
+          "hook": "PM at PhonePe — lateral PM hire, can share candid perspective on day-to-day and what the team prioritises in candidates"
+        },
+        {
+          "name": "Tanya Gupta",
+          "role": "Product Manager at PhonePe",
+          "company": "PhonePe",
+          "url": "https://www.linkedin.com/in/tanya--gupta/",
+          "hook": "PM at PhonePe Bengaluru — secondary cold contact for role scope and team culture intel"
+        }
+      ],
+      "order": [
+        "1. Divyanshu Verma — IIT Kanpur + Associate Director level at PhonePe, highest referral leverage",
+        "2. Somesh Kumar — IIT Kanpur alumnus, warm alumni connection at PhonePe",
+        "3. Aditya Jain — cold PM contact, useful for role-level intel",
+        "4. Rohit Karande — lateral hire perspective on interview prep"
+      ],
+      "msgHook": "Hi Divyanshu, I'm Shobhit — IIT Kanpur ChemE 2022 and currently PM at GoKwik where I've built LLM+RAG AI chatbots and led no-code platform products. I came across the PM opening at PhonePe and saw you on the team as a fellow IITK alum. Given my 3.5 years of consumer product experience and AI product background, I'd love to hear if this role might be a fit and whether you'd be open to passing along my resume to the hiring team."
+    },
+    {
+      "title": "Product Manager II – AI",
+      "company": "Razorpay",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "~2-3 months ago (Feb 2026; still active per Razorpay careers page April 2026)",
+      "comp": "₹30-50L estimated (Glassdoor PM II band at Razorpay)",
+      "exp": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4354793578/",
+      "isNew": false,
+      "fit": "good",
+      "fitLabel": "Good Fit",
+      "strengths": [
+        "AI chatbot with LLMs+RAG at GoKwik (77% automation) directly mirrors Razorpay's PM II – AI mandate to ship AI-first fintech experiences",
+        "Claude API integration for product insights at GoKwik — hands-on agentic AI product ownership at exactly the level Razorpay is embedding AI",
+        "GoKwik's ecommerce checkout context is fintech-adjacent (payments, COD-to-prepaid, checkout optimisation) — fluency in the Razorpay ecosystem",
+        "3.5 years experience sits within 3-5 year window; prior APM at NoBroker + PM at GoKwik shows fast promotion trajectory"
+      ],
+      "gaps": [
+        "No direct experience with payment gateway infrastructure, merchant APIs, or acquiring-side fintech",
+        "Razorpay PM II roles are competitive (fintech-specific product portfolio); domain ramp-up on payment rails, compliance, and risk expected",
+        "No MBA (Razorpay PMs frequently hold IIM degrees; not a hard requirement but visible in peer group)"
+      ],
+      "connected": [
+        {
+          "name": "Siddharth Bangard",
+          "role": "Strategy at GoKwik (Ex-Razorpay, EY)",
+          "company": "GoKwik",
+          "url": "https://in.linkedin.com/in/siddharth-bangard",
+          "hook": "Ex-Razorpay colleague now at GoKwik — warm bridging contact who can intro you to current Razorpay PMs in their network"
+        }
+      ],
+      "cold": [
+        {
+          "name": "Ritesh Dash",
+          "role": "Product Manager at Razorpay",
+          "company": "Razorpay",
+          "url": "https://www.linkedin.com/in/ritesh-dash-93017b132/",
+          "hook": "PM leading transaction & post-payments risk charter at Razorpay — AI-adjacent charter, good cold contact for role scope and hiring bar"
+        },
+        {
+          "name": "Sarthak Thakuria",
+          "role": "Product Manager at Razorpay",
+          "company": "Razorpay",
+          "url": "https://www.linkedin.com/in/sarthakthakuria/",
+          "hook": "PM at Razorpay Bengaluru with 5+ years at the company — senior PM perspective on what PM II – AI role entails"
+        }
+      ],
+      "order": [
+        "1. Siddharth Bangard — Ex-Razorpay, now at GoKwik — shared current company makes this the warmest bridge; ask for warm intro to current Razorpay PMs",
+        "2. Ritesh Dash — cold contact in AI-adjacent Razorpay charter, relevant for role intel",
+        "3. Sarthak Thakuria — senior PM cold contact for interview and team structure context"
+      ],
+      "msgHook": "Hi Siddharth, I'm Shobhit — PM at GoKwik where I'm building LLM+RAG AI chatbots and agentic automation products. I noticed your Razorpay background and wanted to reach out — I'm exploring the PM II – AI role at Razorpay and would love a warm intro to someone on the product team if you have a connection. My AI product experience (77% chatbot automation, Claude API) seems directly relevant to what Razorpay is building in AI-first fintech. Happy to share my resume!"
+    },
+    {
+      "title": "Associate Product Manager",
+      "company": "Lifesight",
+      "location": "Bengaluru, Karnataka, India (Onsite)",
+      "posted": "Nov 8, 2025 (still actively listed on LinkedIn and Zoho Recruit April 2026)",
+      "comp": "Not disclosed (Weekday estimate: ₹12-20L for APM band at Lifesight)",
+      "exp": "2-4 years",
+      "url": "https://www.linkedin.com/jobs/view/4334656851/",
+      "isNew": false,
+      "fit": "partial",
+      "fitLabel": "Partial Fit",
+      "strengths": [
+        "AI chatbot product at GoKwik (LLMs+RAG, Claude API) demonstrates fluency in AI/ML product development — Lifesight is an AI-powered marketing measurement platform",
+        "SQL proficiency and A/B testing experience match Lifesight's data-science-centric PM role (defining KPIs, monitoring model accuracy)",
+        "NoBroker Convozen.AI NLP integration (10% sales boost) shows experience shipping NLP-based product features end-to-end",
+        "2-4 year experience window fits Shobhit's 3.5 year profile; APM → PM trajectory signals fast execution"
+      ],
+      "gaps": [
+        "No marketing analytics, attribution modelling (MTA/MMM), or marketing measurement domain experience — core of what Lifesight builds",
+        "Lifesight's B2B SaaS model (serving marketing teams across 5 countries) differs from Shobhit's B2C/D2C-focused prior roles",
+        "No prior exposure to ad-tech, DSPs, or marketing data platforms that Lifesight integrates with"
+      ],
+      "connected": [],
+      "cold": [
+        {
+          "name": "Amir Memon",
+          "role": "Product Manager at Lifesight",
+          "company": "Lifesight",
+          "url": "https://www.linkedin.com/in/amir-memon-55039916a/",
+          "hook": "PM with 4+ years at Lifesight Bengaluru — senior IC who knows APM hiring process and can provide candid team and culture intel"
+        },
+        {
+          "name": "Aman Rai",
+          "role": "Lifesight (Unified Marketing Measurement Platform)",
+          "company": "Lifesight",
+          "url": "https://www.linkedin.com/in/aman-rai-ba415916b/",
+          "hook": "Lifesight team member in Bengaluru — good secondary contact for team structure and role scope"
+        }
+      ],
+      "order": [
+        "1. Amir Memon — senior PM at Lifesight, best cold contact for APM application process intel",
+        "2. Aman Rai — secondary Lifesight team contact for culture and team structure"
+      ],
+      "msgHook": "Hi Amir, I'm Shobhit — PM at GoKwik where I've been building AI chatbot and analytics products using LLMs, RAG, and the Claude API. I came across the APM opening at Lifesight and was excited by the AI-powered marketing measurement focus. My AI/data product background and SQL skills seem well-aligned — would love to hear your perspective on the team and what Lifesight looks for in APMs. Happy to share my resume if helpful!"
+    },
+    {
+      "title": "AI Product Manager",
+      "company": "Writesonic",
+      "location": "India – Remote",
+      "posted": "~recent (active on Workable, Remotive, Himalayas as of April 2026)",
+      "comp": "Not disclosed (YC-backed startup; competitive with equity component)",
+      "exp": "Not stated (skill-based role; no explicit years required — track record of shipping is the bar)",
+      "url": "https://www.linkedin.com/jobs/view/4400978164/",
+      "isNew": false,
+      "fit": "good",
+      "fitLabel": "Good Fit",
+      "strengths": [
+        "LLM+RAG AI chatbot at GoKwik (77% automation) directly matches Writesonic's AI PM mandate to prototype and ship with Claude Code/Cursor-class AI tools",
+        "Claude API usage at GoKwik for product insights is a direct match — Writesonic's AI platform is designed to work alongside Claude and similar LLMs",
+        "GoKwik no-code chatbot platform ownership demonstrates ability to ship self-serve AI products with minimal engineering hand-holding",
+        "AI/ML skill set + roadmap ownership + A/B testing culture aligns with Writesonic's fast-iteration, user-research-driven product philosophy"
+      ],
+      "gaps": [
+        "Writesonic is an AI SEO/content creation platform — Shobhit's background is ecommerce and real estate, not content or marketing tech",
+        "Role expects PMs to use AI coding tools (Claude Code, Cursor) to prototype directly — requires willingness to write code or scripts to validate ideas",
+        "Remote-only role removes in-person collaboration; Shobhit's prior experience has been in-office at GoKwik and NoBroker"
+      ],
+      "connected": [],
+      "cold": [
+        {
+          "name": "Anmol Verma",
+          "role": "at Writesonic",
+          "company": "Writesonic",
+          "url": "https://www.linkedin.com/in/anmol-verma7/",
+          "hook": "Writesonic team member in India — reachable for cold outreach to understand hiring pipeline and team culture for the AI PM role"
+        }
+      ],
+      "order": [
+        "1. Anmol Verma — only identified Writesonic contact in India; cold outreach to get resume in front of hiring team",
+        "2. Apply directly via Workable (jobs.workable.com/view/s5EUfgxnGAAZLCJNaBj4aj) — team is small, direct application reviewed by founders"
+      ],
+      "msgHook": "Hi Anmol, I'm Shobhit — PM at GoKwik where I've built LLM+RAG AI chatbot products (77% automation) using the Claude API, and I own the no-code chatbot platform. I came across the AI Product Manager role at Writesonic and think the fit is strong — I prototype with AI tools and am comfortable working at the intersection of product and engineering. Would love to understand the team structure and how to best put my application in front of the right person!"
+    }
+  ]
+}
